@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas Babyyyy 🎄</title>
+<!--
+  The tree comes from Christmas Tree Code Photo Book
+  Created by Carlos Guzman · https://envynet.com
+  GitHub & Instagram: @guzmanzerouno
+  Free to use and adapt. Keeping this author credit is a condition of the license (see LICENSE.txt).
+-->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#04050a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🎄%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<script>
+  // ───── The words and the song. Change them here, between the quotes. ─────
+  const WISH = 'MERRY CHRISTMAS BABYYYY';
+  const LOVE = 'I LOVE YOUUU BEYONNNDDDDDDD';
+  const SONG = 1;   // 1 All I Want for Christmas Is You (Mariah Carey) · 2 Snowman (Sia) · 3 Like It's Christmas (Jonas Brothers) · 4 Last Christmas (Wham!)
+</script>
+
+<main id="app">
+  <section id="stage">
+    <canvas id="scene" role="img" aria-label="A Christmas tree made of letters, with our photos hanging on it"></canvas>
+    <nav id="keys">
+      <button id="k-music" aria-label="Music on or off">♪</button>
+      <button id="k-again" aria-label="Play it again">↻</button>
+    </nav>
+    <p id="song"></p>
+    <p id="hint">drag to spin<br>tap a photo</p>
+    <div id="words"><p id="wish"></p><p id="love"></p></div>
+    <p id="sign">@guzmanzerouno</p>
+  </section>
+
+  <section id="cover">
+    <button id="open" disabled>wrapping it up…</button>
+    <p>♪ sound on</p>
+  </section>
+
+  <aside id="player">
+    <p><span>tap ▶ to hear the song</span><button id="hide" aria-label="Close">✕</button></p>
+    <iframe id="sc" title="SoundCloud" allow="autoplay; encrypted-media" scrolling="no"></iframe>
+  </aside>
+</main>
+
+<section id="plain"></section>
+
+<script src="arbolito.js?v=2"></script>
+<script src="app.js?v=2"></script>
+<script src="photos.js" onerror="hang([])"></script>
+</body>
+</html>
