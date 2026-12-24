@@ -66,7 +66,7 @@ function plain() {                              // no WebGL: the photos and the 
   const add = (tag, text) => { const el = document.createElement(tag); el.textContent = text; $('plain').append(el); return el; };
   add('h1', WISH);
   for (const src of pictures) Object.assign(add('img', ''), { src, alt: '' });
-  add('h2', LOVE); add('small', '@guzmanzerouno');
+  add('h2', LOVE); add('small', 'made by jerdzdidan · tree by @guzmanzerouno');
 }
 addEventListener('error', e => { if (!show.plain && /(arbolito|app)\.js/.test(e.filename || '')) plain(); });
 
